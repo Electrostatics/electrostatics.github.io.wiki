@@ -1,1 +1,1 @@
-Welcome to the electrostatics.github.io wiki!
+Welcome to the electrostatics.github.io wiki!  I am dropping text here that I would like to see added to http://www.poissonboltzmann.org.  I probably should create these as issues but it would be nice for them to be readable in the interim.
